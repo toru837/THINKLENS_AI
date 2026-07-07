@@ -1,36 +1,145 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# ThinkLens AI
+
+ThinkLens AI is an AI-powered document reader that helps users understand documents faster by generating explanations and simplified summaries directly beside selected text.
+
+> 🚧 **Project Status:** Under Development
+
+---
+
+## Features
+
+- Upload text-based PDF (up to 30 pages) and TXT files
+- Extract and display document text
+- Generate document topics
+- Highlight any text in the document
+- AI-powered **Explain** feature
+- AI-powered **Simplify** feature
+- Floating annotations beside selected text
+- Clean and responsive user interface
+
+---
+
+## Tech Stack
+
+- Next.js (App Router)
+- JavaScript
+- React
+- Tailwind CSS
+- OpenAI API
+- pdf-parse
+
+---
+
+## Project Structure
+
+```
+thinklens-ai/
+│
+├── app/
+│   ├── api/
+│   │   └── parse/
+│   ├── layout.js
+│   ├── page.js
+│   └── globals.css
+│
+├── components/
+│   └── UploadBox.js
+│
+├── public/
+├── .env.local
+├── package.json
+└── README.md
+```
+
+---
 
 ## Getting Started
 
-First, run the development server:
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/toru837/THINKLENS_AI.git
+```
+
+### 2. Move into the project
+
+```bash
+cd THINKLENS_AI
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Create an environment file
+
+Create a file named:
+
+```
+.env.local
+```
+
+Add your OpenAI API key:
+
+```env
+OPENAI_API_KEY=your_openai_api_key
+```
+
+### 5. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Current Progress
 
-To learn more about Next.js, take a look at the following resources:
+- ✅ Project setup
+- ✅ File upload (PDF & TXT)
+- ✅ PDF text extraction
+- ✅ Display extracted document
+- 🚧 Topic generation
+- 🚧 Text selection
+- 🚧 OpenAI integration
+- 🚧 Annotation UI
+- 🚧 UI polish
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Future Improvements
 
-## Deploy on Vercel
+- Search inside documents
+- Dark mode
+- Support for larger PDFs
+- Export annotations
+- Multi-document workspace
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Screenshots
+
+Coming Soon.
+
+---
+
+## Author
+
+**Uttam Rathore**
+
+- GitHub: https://github.com/toru837
+- LinkedIn: https://linkedin.com/in/uttam0111
+
+---
+
+## License
+
+This project is developed for learning, research, and portfolio purposes.
